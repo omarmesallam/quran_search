@@ -1,0 +1,10 @@
+{
+  "data_file": "data/quran.json",
+  "whole_word": false,
+  "strict": false,
+  "exact": false,
+  "within_surah": false,
+  "show_tashkeel": true,
+  "json": false,
+  "default_query": null
+}
